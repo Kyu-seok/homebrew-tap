@@ -1,8 +1,8 @@
 class Hush < Formula
   desc "Touch-friendly terminal volume control"
   homepage "https://github.com/Kyu-seok/hush"
-  url "https://github.com/Kyu-seok/hush/archive/refs/tags/v0.0.1.tar.gz"
-  sha256 "90f2e726da3b523adf0374aa6a4c1efae103063a45dd70ed528bcd25ae7dbca2"
+  url "https://github.com/Kyu-seok/hush/archive/refs/tags/v1.0.0.tar.gz"
+  sha256 "b297aa8b45276833f1e285c524580f5b767db8b51f23e13fe1e4c5fa5f6ac29c"
   license "MIT"
   head "https://github.com/Kyu-seok/hush.git", branch: "main"
 
